@@ -1,5 +1,5 @@
 # Página pública de situação do OZAVI PDF Online (Upptime, licença MIT).
-# REGRA: só endereços PÚBLICOS do site. Nunca colocar rotas internas (/api/admin...), chaves, e-mails ou detalhes técnicos.
+# REGRA: só endereços PÚBLICOS do site. Nunca colocar rotas internas, chaves, e-mails ou detalhes técnicos.
 owner: ozavisupport-arch
 repo: ozavi-status
 skipDescriptionUpdate: true
